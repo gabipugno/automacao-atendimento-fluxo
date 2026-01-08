@@ -1,0 +1,5 @@
+## Testes Realizados
+
+- Teste com solicitação comercial
+- Teste com solicitação de suporte
+- Teste com informação incompleta

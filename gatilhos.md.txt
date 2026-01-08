@@ -1,0 +1,4 @@
+## Gatilhos
+
+- Novo formulário preenchido
+- Nova mensagem recebida

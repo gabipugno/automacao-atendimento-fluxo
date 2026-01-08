@@ -1,0 +1,7 @@
+## Fluxo da Automação
+
+1. Cliente envia mensagem ou formulário
+2. Sistema identifica o tipo de solicitação
+3. Se for comercial → encaminha para vendas
+4. Se for suporte → envia resposta automática
+5. Finaliza o atendimento
